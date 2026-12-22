@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DASOMX Inc.
 """Load the public N-Triples export and run integrity checks and sample queries."""
 import gzip
 import hashlib

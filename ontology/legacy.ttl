@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Copyright (c) 2026 DASOMX Inc.
 @prefix k: <https://example.org/kr22/r1/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -76,3 +78,8 @@ k:Lesson a owl:Class .
 
 k:Standard a owl:Class .
 
+
+<https://github.com/dasomx/korea-education-ontology/blob/main/ontology/legacy.ttl>
+    <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> ;
+    <http://purl.org/dc/terms/creator> "DASOMX Inc." ;
+    <http://purl.org/dc/terms/rights> <https://github.com/dasomx/korea-education-ontology/blob/main/LICENSING.md> .

@@ -6,6 +6,15 @@
 
 [데이터 다운로드 · education.nt.gz](https://github.com/dasomx/korea-education-ontology/releases/download/v1.0.0/education.nt.gz) · [릴리스](https://github.com/dasomx/korea-education-ontology/releases/tag/v1.0.0) · [파일 무결성 정보](manifest.json) · [SPARQL 예제 14개](queries/)
 
+## 라이선스
+
+| 자료 | 이용 조건 |
+|---|---|
+| 온톨로지, RDF 데이터, SHACL, 문서 | [CC BY 4.0](LICENSE) · 출처와 라이선스를 표시하고 수정 시 변경 사실을 밝혀 주세요. |
+| Python 코드와 SPARQL 예제 | [MIT](LICENSES/MIT.txt) · 저작권 및 허가 고지를 유지해 주세요. |
+
+두 범주 모두 상업적 이용과 수정이 가능합니다. DASOMX가 권리를 보유한 부분에 적용되며, 공개된 v1.0.0도 포함합니다. [적용 범위, 원자료 권리 및 출처 표시 예시](LICENSING.md)를 확인하세요.
+
 ## 시작하기
 
 공개본 **5,220,674 트리플**을 gzip으로 압축한 N-Triples 파일 하나에 담았습니다. Python 3.9 이상에서 다음 명령으로 내려받아 해시, 트리플 수, 연결 상태를 확인할 수 있습니다. 메모리에서 전체 그래프를 읽으므로 여유 메모리가 있는 환경을 권장합니다.

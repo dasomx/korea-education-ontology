@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Copyright (c) 2026 DASOMX Inc.
 @prefix k: <https://example.org/k22/> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -109,3 +111,8 @@ k:skill rdfs:domain k:LearningElement ; rdfs:range k:Skill .
 k:inState rdfs:domain k:Observation ; rdfs:range k:Estimate .
 k:basedOn rdfs:domain k:Recommendation ; rdfs:range k:Estimate .
 k:rule rdfs:domain k:Recommendation ; rdfs:range k:Rule .
+
+<https://github.com/dasomx/korea-education-ontology/blob/main/ontology/schema.ttl>
+    <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> ;
+    <http://purl.org/dc/terms/creator> "DASOMX Inc." ;
+    <http://purl.org/dc/terms/rights> <https://github.com/dasomx/korea-education-ontology/blob/main/LICENSING.md> .

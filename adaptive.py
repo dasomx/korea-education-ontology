@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DASOMX Inc.
 # Synthetic evidence only. Do not auto-promote lexical links to requirements.
 def decide(evidence):
  if any(type(v)!=int or v not in (0,1) for v in evidence):raise ValueError('0 또는 1 필요')

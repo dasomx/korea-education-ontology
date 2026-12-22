@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 DASOMX Inc.
 .venv/
 __pycache__/
 .DS_Store

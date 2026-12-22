@@ -2,5 +2,9 @@
   "filename": "education.nt.gz",
   "triples": 5220674,
   "sha256": "e7aedd2c08c4e5e3bd61c4393e6f541ad80d2f4955a5d6336fce5cfee57bad4e",
-  "bytes": 42810959
+  "bytes": 42810959,
+  "license": "CC-BY-4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "DASOMX Inc.",
+  "rights": "https://github.com/dasomx/korea-education-ontology/blob/main/LICENSING.md"
 }

@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: CC-BY-4.0
+# Copyright (c) 2026 DASOMX Inc.
 @prefix k: <https://example.org/k22/> .
 @prefix sh: <http://www.w3.org/ns/shacl#> .
 k:StatementShape a sh:NodeShape ; sh:targetClass k:Statement ;
@@ -59,3 +61,8 @@ sh:property [ sh:path k:origin ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Stat
 sh:property [ sh:path k:destination ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Statement ] ;
 sh:property [ sh:path k:reason ; sh:minCount 1 ; sh:maxCount 1 ] ;
 sh:property [ sh:path k:review ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+<https://github.com/dasomx/korea-education-ontology/blob/main/ontology/shapes.ttl>
+    <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> ;
+    <http://purl.org/dc/terms/creator> "DASOMX Inc." ;
+    <http://purl.org/dc/terms/rights> <https://github.com/dasomx/korea-education-ontology/blob/main/LICENSING.md> .
