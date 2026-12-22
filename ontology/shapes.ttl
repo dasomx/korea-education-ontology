@@ -1,0 +1,61 @@
+@prefix k: <https://example.org/k22/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+k:StatementShape a sh:NodeShape ; sh:targetClass k:Statement ;
+sh:property [ sh:path k:notation ; sh:minCount 1 ; sh:maxCount 1 ] ;
+sh:property [ sh:path k:course ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Course ] ;
+sh:property [ sh:path k:school ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:SchoolLevel ] ;
+sh:property [ sh:path k:mentions ; sh:minCount 1 ; sh:class k:Term ] ;
+sh:property [ sh:path k:attitudeStatus ; sh:minCount 1 ; sh:maxCount 1 ] ;
+sh:property [ sh:path [ sh:inversePath k:ofStatement ] ; sh:minCount 1 ; sh:class k:LearningElement ] .
+k:LearningElementShape a sh:NodeShape ; sh:targetClass k:LearningElement ;
+sh:property [ sh:path k:skill ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Skill ] ;
+sh:property [ sh:path k:topic ; sh:minCount 1 ; sh:class k:Term ] ;
+sh:property [ sh:path k:ofStatement ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Statement ] ;
+sh:property [ sh:path k:strategy ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Strategy ] ;
+sh:property [ sh:path k:riskCandidate ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:ErrorPattern ] ;
+sh:property [ sh:path [ sh:inversePath k:assesses ] ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:TaskDraft ] ;
+sh:property [ sh:path k:practice ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:StudyCard ] .
+k:ParagraphShape a sh:NodeShape ; sh:targetClass k:Paragraph ;
+sh:property [ sh:path k:inAnnex ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Annex ] ;
+sh:property [ sh:path k:ordinal ; sh:minCount 1 ; sh:maxCount 1 ] .
+k:StudyCardShape a sh:NodeShape ; sh:targetClass k:StudyCard ;
+sh:property [ sh:path k:objective ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:LearningElement ] ;
+sh:property [ sh:path k:exercise ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:TaskDraft ] ;
+sh:property [ sh:path k:reading ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Statement ] .
+k:TaskDraftShape a sh:NodeShape ; sh:targetClass k:TaskDraft ;
+sh:property [ sh:path k:assesses ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:LearningElement ] ;
+sh:property [ sh:path k:prompt ; sh:minCount 1 ; sh:maxCount 1 ] ;
+sh:property [ sh:path k:rubric ; sh:minCount 1 ; sh:maxCount 1 ] .
+k:MediaShape a sh:NodeShape ; sh:targetClass k:Media ;
+sh:property [ sh:path k:forLesson ; sh:minCount 1 ; sh:maxCount 1 ] .
+k:LocalItemShape a sh:NodeShape ; sh:targetClass k:LocalItem ;
+sh:property [ sh:path k:forLesson ; sh:minCount 1 ; sh:maxCount 1 ] .
+k:ObservationShape a sh:NodeShape ; sh:targetClass k:Observation ;
+sh:property [ sh:path k:item ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:TaskDraft ] ;
+sh:property [ sh:path k:inState ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Estimate ] ;
+sh:property [ sh:path k:outcome ; sh:minCount 1 ; sh:maxCount 1 ] .
+k:EstimateShape a sh:NodeShape ; sh:targetClass k:Estimate ;
+sh:property [ sh:path k:learner ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:SimulatedLearner ] ;
+sh:property [ sh:path k:aboutElement ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:LearningElement ] .
+k:RecommendationShape a sh:NodeShape ; sh:targetClass k:Recommendation ;
+sh:property [ sh:path k:rule ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Rule ] ;
+sh:property [ sh:path k:basedOn ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Estimate ] ;
+sh:property [ sh:path k:resource ; sh:minCount 1 ; sh:maxCount 1 ] .
+k:ContentEntryShape a sh:NodeShape ; sh:targetClass k:ContentEntry ;
+sh:property [ sh:path k:category ; sh:minCount 1 ; sh:maxCount 1 ] ;
+sh:property [ sh:path k:underHeading ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Paragraph ] .
+k:PriorCandidateShape a sh:NodeShape ; sh:targetClass k:PriorCandidate ;
+sh:property [ sh:path k:origin ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Statement ] ;
+sh:property [ sh:path k:destination ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Statement ] ;
+sh:property [ sh:path k:reason ; sh:minCount 1 ; sh:maxCount 1 ] ;
+sh:property [ sh:path k:review ; sh:minCount 1 ; sh:maxCount 1 ] .
+k:TransferCandidateShape a sh:NodeShape ; sh:targetClass k:TransferCandidate ;
+sh:property [ sh:path k:origin ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Statement ] ;
+sh:property [ sh:path k:destination ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Statement ] ;
+sh:property [ sh:path k:reason ; sh:minCount 1 ; sh:maxCount 1 ] ;
+sh:property [ sh:path k:review ; sh:minCount 1 ; sh:maxCount 1 ] .
+k:ReviewCandidateShape a sh:NodeShape ; sh:targetClass k:ReviewCandidate ;
+sh:property [ sh:path k:origin ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Statement ] ;
+sh:property [ sh:path k:destination ; sh:minCount 1 ; sh:maxCount 1 ; sh:class k:Statement ] ;
+sh:property [ sh:path k:reason ; sh:minCount 1 ; sh:maxCount 1 ] ;
+sh:property [ sh:path k:review ; sh:minCount 1 ; sh:maxCount 1 ] .

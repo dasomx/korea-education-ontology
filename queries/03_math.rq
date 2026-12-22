@@ -1,0 +1,5 @@
+PREFIX k: <https://example.org/k22/>
+PREFIX o: <https://example.org/kr22/r1/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?edition ?focus ?task ?rubric WHERE { ?s k:notation "4수04-01" ; k:edition ?edition . ?e k:ofStatement ?s ; k:focus ?focus . ?q k:assesses ?e ; k:prompt ?task ; k:rubric ?rubric } ORDER BY ?edition ?focus

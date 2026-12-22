@@ -1,0 +1,20 @@
+{
+  "triples": 5220674,
+  "checks": 16,
+  "rows": {
+    "01_by_annex.rq": 36,
+    "02_by_edition.rq": 3,
+    "03_math.rq": 6,
+    "04_facets.rq": 4,
+    "05_prior.rq": 728,
+    "06_design.rq": 23,
+    "07_media.rq": 24,
+    "08_tasks.rq": 2,
+    "09_profile.rq": 5,
+    "10_recommend.rq": 5,
+    "11_value.rq": 5,
+    "12_collision.rq": 8,
+    "13_paths.rq": 3,
+    "14_core.rq": 6
+  }
+}

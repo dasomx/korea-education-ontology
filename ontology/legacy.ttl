@@ -1,0 +1,78 @@
+@prefix k: <https://example.org/kr22/r1/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+k:Element a owl:Class .
+
+k:aligns a owl:ObjectProperty ;
+    rdfs:domain k:Lesson ;
+    rdfs:range k:Standard .
+
+k:attitude a owl:ObjectProperty .
+
+k:category a owl:DatatypeProperty .
+
+k:code a owl:DatatypeProperty .
+
+k:context a owl:DatatypeProperty .
+
+k:document a owl:ObjectProperty ;
+    rdfs:domain k:Standard ;
+    rdfs:range k:Document .
+
+k:evidenceFor a owl:ObjectProperty ;
+    rdfs:domain k:Task ;
+    rdfs:range k:Annotation .
+
+k:next a owl:ObjectProperty ;
+    rdfs:domain k:Lesson ;
+    rdfs:range k:Lesson .
+
+k:observes a owl:ObjectProperty .
+
+k:page a owl:DatatypeProperty .
+
+k:prior a owl:ObjectProperty ;
+    rdfs:domain k:Hypothesis ;
+    rdfs:range k:Standard .
+
+k:prompt a owl:DatatypeProperty .
+
+k:proposed a owl:ObjectProperty .
+
+k:rawCode a owl:DatatypeProperty .
+
+k:reason a owl:DatatypeProperty .
+
+k:relatesElement a owl:ObjectProperty .
+
+k:rubric a owl:DatatypeProperty .
+
+k:sha256 a owl:DatatypeProperty .
+
+k:skill a owl:ObjectProperty .
+
+k:status a owl:DatatypeProperty .
+
+k:subject a owl:DatatypeProperty .
+
+k:target a owl:ObjectProperty ;
+    rdfs:domain k:Hypothesis ;
+    rdfs:range k:Standard .
+
+k:term a owl:DatatypeProperty .
+
+k:topic a owl:ObjectProperty .
+
+k:Annotation a owl:Class .
+
+k:Document a owl:Class .
+
+k:Task a owl:Class .
+
+k:Hypothesis a owl:Class .
+
+k:Lesson a owl:Class .
+
+k:Standard a owl:Class .
+

@@ -1,0 +1,5 @@
+PREFIX k: <https://example.org/k22/>
+PREFIX o: <https://example.org/kr22/r1/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?code ?name ?text WHERE { ?s k:notation ?code ; k:course/rdfs:label ?name ; rdfs:label ?text FILTER(?code IN ("12스문01-01","12심독01-01")) } ORDER BY ?code ?name

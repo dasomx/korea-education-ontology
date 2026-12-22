@@ -1,0 +1,5 @@
+PREFIX k: <https://example.org/k22/>
+PREFIX o: <https://example.org/kr22/r1/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?course (COUNT(?m) AS ?n) WHERE { ?m a k:Media ; k:forLesson/o:subject ?course } GROUP BY ?course

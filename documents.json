@@ -1,0 +1,248 @@
+{
+ "1": {
+  "archive": "1.zip",
+  "lines": 1466,
+  "sha256": "34f49b6cf5ca7efa7dcc0e1d644e372b3578c7dd61173f8cbfb663232bce8510",
+  "title": "[별책1] 초중등학교 교육과정 총론"
+ },
+ "2": {
+  "archive": "1.zip",
+  "lines": 13433,
+  "sha256": "bbb12851304ac2fd5dae45bac8ccc0bbb57a37469afb7a298a0a2550f827fe8b",
+  "title": "[별책2] 초등학교 교육과정"
+ },
+ "3": {
+  "archive": "1.zip",
+  "lines": 16479,
+  "sha256": "6ec3f748f176322c4437659fee3716287642a8931ac1a7b257a371f669e49bfc",
+  "title": "[별책3] 중학교 교육과정"
+ },
+ "4": {
+  "archive": "1.zip",
+  "lines": 43228,
+  "sha256": "a160a5c6a101cea08ed2b0548f446d2f82d296285a47dfc735b07d9d82cf688a",
+  "title": "[별책4] 고등학교 교육과정"
+ },
+ "5": {
+  "archive": "2.zip",
+  "lines": 2500,
+  "sha256": "4676c508a0d895447475de5ac6bf7f30c21976eecbe3f721312d8dda4a997b12",
+  "title": "[별책5] 국어과 교육과정"
+ },
+ "6": {
+  "archive": "2.zip",
+  "lines": 1236,
+  "sha256": "769330933b3d8f0dc8a14c538b7d6a61f7ec6fa91a1ec3ffed90d86b5c8d3d97",
+  "title": "[별책6] 도덕과 교육과정"
+ },
+ "7": {
+  "archive": "2.zip",
+  "lines": 4405,
+  "sha256": "3815d0c5254d3012026e3a0b6ee36873ec566c47217bb5a660098ec2a82f93d6",
+  "title": "[별책7] 사회과 교육과정"
+ },
+ "8": {
+  "archive": "2.zip",
+  "lines": 3893,
+  "sha256": "aab8eed59ecf244223d04afad75f4cf5ac5085fadcfc3cf52c2f6d54ddfc7856",
+  "title": "[별책8] 수학과 교육과정"
+ },
+ "9": {
+  "archive": "2.zip",
+  "lines": 4597,
+  "sha256": "d049caa5b3e7420a0505345dc70ca325faf65a18468ba393eec103b44b78c790",
+  "title": "[별책9] 과학과 교육과정"
+ },
+ "10": {
+  "archive": "2.zip",
+  "lines": 2965,
+  "sha256": "3cd7a23dc33ab58d94aaa3b8cf081f1fc8adf143f6e7b1e741d0feb6b7053818",
+  "title": "[별책10] 실과(기술가정)정보과 교육과정"
+ },
+ "11": {
+  "archive": "2.zip",
+  "lines": 1581,
+  "sha256": "a7e55b984bec384e65b0d167f74788fd801b87a45ada082b6eb85d49ae509ee7",
+  "title": "[별책11] 체육과 교육과정"
+ },
+ "12": {
+  "archive": "2.zip",
+  "lines": 1129,
+  "sha256": "e8d09ded2708e080d470e79a1a298df68860189e75cc1c480e97a3afa4309d03",
+  "title": "[별책12] 음악과 교육과정"
+ },
+ "13": {
+  "archive": "2.zip",
+  "lines": 893,
+  "sha256": "029bf171f97590c099535555b5ac4d9a097d818ad78aecfb86a0de34aaa25426",
+  "title": "[별책13] 미술과 교육과정"
+ },
+ "14": {
+  "archive": "2.zip",
+  "lines": 8081,
+  "sha256": "0e006d706ba2666ec32135ce2d8e739cd3748764559492e04fb7a3e04b77aeb6",
+  "title": "[별책14] 영어과 교육과정"
+ },
+ "15": {
+  "archive": "3.zip",
+  "lines": 858,
+  "sha256": "b4d25e4d1cf003b0296d416a4973c48e1389ccb355938a7236a81b231b472f17",
+  "title": "[별책15] 바른 생활, 슬기로운 생활, 즐거운 생활 교육과정"
+ },
+ "16": {
+  "archive": "3.zip",
+  "lines": 19043,
+  "sha256": "ed3751b3c6c0981554674f13a2b68cb3ccb83265741a491bcc732866401320e0",
+  "title": "[별책16] 제2외국어과 교육과정"
+ },
+ "17": {
+  "archive": "3.zip",
+  "lines": 636,
+  "sha256": "69fc0307bc982b6dc75d99c47aca087b9da985247407c232e6d7e3c1940dfb77",
+  "title": "[별책17] 한문과 교육과정"
+ },
+ "18": {
+  "archive": "3.zip",
+  "lines": 755,
+  "sha256": "934c101c88beadb3b1ecfd46677936d3e0a38e3c9294f004e1da323abd7d6195",
+  "title": "[별책18] 중학교 선택 교과 교육과정"
+ },
+ "19": {
+  "archive": "3.zip",
+  "lines": 1933,
+  "sha256": "03c71fb1ccf18ca743c11c8908ea97e5c74d81711d05162da0497cc9a95ae75f",
+  "title": "[별책19] 고등학교 교양 교과 교육과정"
+ },
+ "20": {
+  "archive": "3.zip",
+  "lines": 2927,
+  "sha256": "4b0aaa86a2899b6bbc68b83a8ef66177fc0bbaa827fae35c35851bf27971ef3a",
+  "title": "[별책20] 과학 계열 선택 과목 교육과정"
+ },
+ "21": {
+  "archive": "3.zip",
+  "lines": 1415,
+  "sha256": "e041033f9354fe8fc23f30eaf74de18778131c28117c36601b12197dadfb1676",
+  "title": "[별책21] 체육 계열 선택 과목 교육과정"
+ },
+ "22": {
+  "archive": "3.zip",
+  "lines": 7093,
+  "sha256": "a65f250eb3cdd9e33667138253cd7d7e5fc91050c024c4e53f9ed9e6407affc5",
+  "title": "[별책22] 예술 계열 선택 교과 교육과정"
+ },
+ "23": {
+  "archive": "4.zip",
+  "lines": 11280,
+  "sha256": "49d29e0fedf120ec1cf3954af4c3705c53f5bee20dc753507387988cfb35fbfc",
+  "title": "[별책23] 경영·금융 전문 교과 교육과정"
+ },
+ "24": {
+  "archive": "4.zip",
+  "lines": 6695,
+  "sha256": "a59cfc11dc303613afd7d2641bd0549622673968486380663632d3be4f445ca8",
+  "title": "[별책24] 보건·복지 전문 교과 교육과정"
+ },
+ "25": {
+  "archive": "4.zip",
+  "lines": 12921,
+  "sha256": "7e4e9fe6ea58eeb93acad8a3c6e3a28627a9f736abf8ff9f60a9d5f512127a0b",
+  "title": "[별책25] 문화·예술·디자인·방송 전문 교과 교육과정"
+ },
+ "26": {
+  "archive": "4.zip",
+  "lines": 4817,
+  "sha256": "130df9c2603e5f10ca5bd1ce44c2e6dbd8f2e11dde0b40ef2579a23d32e113f8",
+  "title": "[별책26] 미용 전문 교과 교육과정"
+ },
+ "27": {
+  "archive": "4.zip",
+  "lines": 6095,
+  "sha256": "2b562648a4752ff9ba64e04323667b8447bc704ba3c611e160cc1a5c1e074f1d",
+  "title": "[별책27] 관광·레저 전문 교과 교육과정"
+ },
+ "28": {
+  "archive": "4.zip",
+  "lines": 12739,
+  "sha256": "f2247a94396db801beac7a206c96d319552e4572eedec99377f3e5d9434f0f24",
+  "title": "[별책28] 식품·조리 전문 교과 교육과정"
+ },
+ "29": {
+  "archive": "4.zip",
+  "lines": 9568,
+  "sha256": "798455d72b90edad736e07ce014c9339aacdc87962a3dcaba9d72273501b9e42",
+  "title": "[별책29] 건축·토목 전문 교과 교육과정"
+ },
+ "30": {
+  "archive": "4.zip",
+  "lines": 24816,
+  "sha256": "df26f7fe4609060c7cd75bd15a1d3b777262dd505cc39e878ab62a880c55a1be",
+  "title": "[별책30] 기계 전문 교과 교육과정"
+ },
+ "31": {
+  "archive": "4.zip",
+  "lines": 10729,
+  "sha256": "467416462b9e376f44488a29db9a442772ca51ac5d34e55792b4bb69843660f7",
+  "title": "[별책31] 재료 전문 교과 교육과정"
+ },
+ "32": {
+  "archive": "4.zip",
+  "lines": 6920,
+  "sha256": "8ca12b3db3e58fd13980e15f6a7a6bed6106767a4c2494f0c66c228b213f15c9",
+  "title": "[별책32] 화학 공업 전문 교과 교육과정"
+ },
+ "33": {
+  "archive": "4.zip",
+  "lines": 9078,
+  "sha256": "8284b910302bd482bdfaa2810681c50b384f8f45cfbac65419c3e5dcfd5aa83b",
+  "title": "[별책33] 섬유·의류 전문 교과 교육과정"
+ },
+ "34": {
+  "archive": "4.zip",
+  "lines": 19744,
+  "sha256": "0022da5ad8c635ed355213ee7b1681e419f26bfe2658cd82bf561e69e0d587d6",
+  "title": "[별책34] 전기·전자 전문 교과 교육과정"
+ },
+ "35": {
+  "archive": "4.zip",
+  "lines": 7843,
+  "sha256": "a1bf6f939b58b08ffb1843b15529e0952b0ef45f3d8ee55cfcd9331d023e657a",
+  "title": "[별책35] 정보·통신 전문 교과 교육과정"
+ },
+ "36": {
+  "archive": "4.zip",
+  "lines": 11858,
+  "sha256": "0f4524092a527281c519121b403bbfde7a999b1d3db9c0e27d184995a6929690",
+  "title": "[별책36] 환경·안전·소방 전문 교과 교육과정"
+ },
+ "37": {
+  "archive": "4.zip",
+  "lines": 20591,
+  "sha256": "058153dc52783cf7454a59922c53d79f11ed1f09740f5935dff98b9d09be5e80",
+  "title": "[별책37] 농림·축산 전문 교과 교육과정"
+ },
+ "38": {
+  "archive": "4.zip",
+  "lines": 15396,
+  "sha256": "db7043780ed622f9c717d17b3ab7a73468d8658d5d0661a271a27686a53e21ee",
+  "title": "[별책38] 수산·해운 전문 교과 교육과정"
+ },
+ "39": {
+  "archive": "4.zip",
+  "lines": 4740,
+  "sha256": "366fc9cfe4eaca5361026f8001023d3b5fde14f6974fb99e68838922ba59a04a",
+  "title": "[별책39] 융복합·지식 재산 전문 교과 교육과정"
+ },
+ "40": {
+  "archive": "5.zip",
+  "lines": 266,
+  "sha256": "007bcc7cc556b95138e375496d1d9347530cd2ffcb06e3babf27fc764df8d20b",
+  "title": "[별책40] 창의적 체험활동 교육과정"
+ },
+ "41": {
+  "archive": "5.zip",
+  "lines": 27703,
+  "sha256": "157a11a985b61a60acc193d72ef881d27d395d7cd0c1d390b2e431c669cf5e4c",
+  "title": "[별책41] 한국어+교육과정(제2017-131호)"
+ }
+}
